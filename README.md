@@ -5,6 +5,8 @@
 I build machine learning models, VR/AR experiences and full-stack apps, and I like projects where they meet, such as on-device object detection in AR or an AI character in VR.
 I'm looking for **internships in machine learning, data science, XR / game development and fintech**.
 
+[LinkedIn](https://www.linkedin.com/in/titiksha-raj-pandey) · [Email](mailto:titikshapandey774@gmail.com)
+
 ---
 
 ## Featured projects
