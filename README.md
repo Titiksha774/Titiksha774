@@ -22,6 +22,7 @@ I'm looking for **internships in machine learning, data science, XR / game devel
 ### 📊 Machine learning and data science
 | Project | What it is | Built with |
 |---|---|---|
+| [**Smart Attendance AI**](https://github.com/Titiksha774/Smart-Attendance-AI) · *research paper in progress* | Supervised face-recognition attendance with whole-class engagement indicators from the same camera. Low-confidence matches go to manual review, face templates are encrypted, and engagement is reported only for the whole class, never per student. 41 automated tests. | Python, Flask, OpenCV (YuNet + SFace), MediaPipe |
 | [**Road Accident Risk (NumPy MLP)**](https://github.com/Titiksha774/Road-Accident-Risk-NumPy-MLP) | Neural network written from scratch in NumPy (ensemble of 5 MLPs) that predicts road accident risk; hold-out R² **0.886**, with EDA, an ablation study and a Streamlit dashboard. | Python, NumPy, pandas, Streamlit |
 | [**Premier League Position Classifier**](https://github.com/Titiksha774/Premier-League-Position-Classifier) | Classifies 517 players' positions from 2025-26 season stats, comparing Logistic Regression, Decision Tree, Random Forest and SVM with 5-fold cross-validation (best: **77.9%** accuracy). | Python, scikit-learn, pandas, seaborn |
 | [**Road Accident Risk Prediction**](https://github.com/Titiksha774/Road-Accident-Risk-Prediction) | Gradient boosting model with a web app for exploring the data and predicting risk. | Python, scikit-learn, JavaScript |
